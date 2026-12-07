@@ -8,6 +8,29 @@ function Experience() {
           <div className="group relative flex gap-x-5">
             <div className="relative group-last:after:hidden after:absolute after:top-8 after:bottom-2 after:start-5 after:w-px after:-translate-x-[0.5px] after:bg-gray-400">
               <div className="relative z-10 size-10 flex justify-center items-center">
+                <img className=" shrink-0 rounded-full" src="/img/ptpn-logo.png" alt="Avatar" />
+              </div>
+            </div>
+
+            <div className="grow pb-8 group-last:pb-0">
+              <div className="flex justify-between items-center">
+                <p className="font-semibold text-sm text-gray-900 mb-1">Programmer</p>
+                <h3 className="mb-1 text-xs text-gray-600">Sep 2026 - Present</h3>
+              </div>
+
+              <h3 className="mb-1 text-xs text-gray-900">PT Perkebunan Nusantara IV</h3>
+
+              <ul className="list-disc ms-4 mt-3 space-y-1.5">
+                <li className="ps-1 text-sm text-gray-700">Contributed to the development and enhancement of BEST, an internal Human Resource Information System, using Next.js, React, and TypeScript</li>
+                <li className="ps-1 text-sm text-gray-700">Collaborated with a backend developer to integrate REST APIs, ensuring seamless data exchange between frontend components and backend services</li>
+                <li className="ps-1 text-sm text-gray-700">Improved application functionality and user experience through feature enhancements, bug fixes, and code maintenance</li>
+              </ul>
+            </div>
+          </div>
+
+          <div className="group relative flex gap-x-5">
+            <div className="relative group-last:after:hidden after:absolute after:top-8 after:bottom-2 after:start-5 after:w-px after:-translate-x-[0.5px] after:bg-gray-400">
+              <div className="relative z-10 size-10 flex justify-center items-center">
                 <img className=" shrink-0 rounded-full" src="/img/coding-camp-logo.png" alt="Avatar" />
               </div>
             </div>
@@ -21,9 +44,9 @@ function Experience() {
               <h3 className="mb-1 text-xs text-gray-900">Coding Camp powered by DBS Foundation</h3>
 
               <ul className="list-disc ms-4 mt-3 space-y-1.5">
-                <li className="ps-1 text-sm text-gray-700">Selected as one of the Top 15 Teams Capstone Project out of 469 projects.</li>
-                <li className="ps-1 text-sm text-gray-700">Gained hands-on experience in Python, Machine Learning, and Deep Learning, including data preprocessing, model training, and evaluation, through structured learning and hands-on practice.</li>
-                <li className="ps-1 text-sm text-gray-700">Contributed to StreetWatch, an AI-powered pothole monitoring system, by refining a YOLO-based object detection model, developing a REST API with FastAPI, and deploying it on Hugging Face for public inference.</li>
+                <li className="ps-1 text-sm text-gray-700">Selected as Top 15 Capstone Project out of 469 teams for developing StreetWatch, an AI-powered pothole monitoring system</li>
+                <li className="ps-1 text-sm text-gray-700">Developed backend REST APIs using FastAPI and Python to integrate a YOLO object detection model with custom scoring logic to determine overall road severity from multiple pothole detections</li>
+                <li className="ps-1 text-sm text-gray-700">Deployed and hosted public inference endpoints on Hugging Face Spaces for real-time model integration</li>
               </ul>
             </div>
           </div>
@@ -45,9 +68,9 @@ function Experience() {
               <h3 className="mb-1 text-xs text-gray-900">BEKUP - Baparekraf for Startup</h3>
 
               <ul className="list-disc ms-4 mt-3 space-y-1.5">
-                <li className="ps-1 text-sm text-gray-700">Gained practical experience in building multi-platform applications with Dart and Flutter.</li>
-                <li className="ps-1 text-sm text-gray-700">Completed all mandatory courses on time, earning 5 certificates from Dicoding. </li>
-                <li className="ps-1 text-sm text-gray-700">Contributed to the capstone project by integrating Firebase into the app to enable dynamic backend-managed data.</li>
+                <li className="ps-1 text-sm text-gray-700">Developed multi-platform mobile applications using Dart and Flutter, implementing clean architecture and state management for responsive UI performance</li>
+                <li className="ps-1 text-sm text-gray-700">Built 3 Flutter applications integrated with REST APIs, local storage, and dynamic UI components</li>
+                <li className="ps-1 text-sm text-gray-700">Integrated Firebase (Firestore & Authentication) for the capstone project, enabling real-time data synchronization and secure dynamic user authentication</li>
               </ul>
             </div>
           </div>
@@ -68,9 +91,8 @@ function Experience() {
               <h3 className="mb-1 text-xs text-gray-900">PT PGAS Solution</h3>
 
               <ul className="list-disc ms-4 mt-3 space-y-1.5">
-                <li className="ps-1 text-sm text-gray-700">Performed efficient data entry into spreadsheets using Excel.</li>
-                <li className="ps-1 text-sm text-gray-700">Applied basic data processing, including sorting, filtering, and validation to ensure data accuracy. </li>
-                <li className="ps-1 text-sm text-gray-700">Assisted the team in digitizing and archiving documents, improving the efficiency of data retrieval.</li>
+                <li className="ps-1 text-sm text-gray-700">Managed operational datasets using Microsoft Excel, executing data cleaning, validation, and sorting to maintain high data accuracy</li>
+                <li className="ps-1 text-sm text-gray-700">Digitized and structured physical documents into digital archives, enhancing data accessibility and workflow efficiency across operations</li>
               </ul>
             </div>
           </div>
@@ -91,35 +113,11 @@ function Experience() {
               <h3 className="mb-1 text-xs text-gray-900">Bangkit Academy 2024 Batch 2</h3>
 
               <ul className="list-disc ms-4 mt-3 space-y-1.5">
-                <li className="ps-1 text-sm text-gray-700">Gained extensive knowledge in Cloud Computing, DevOps, Backend Development, and essential Soft Skills through a well rounded learning experience</li>
-                <li className="ps-1 text-sm text-gray-700">Completed all mandatory courses on time, earning 9 certifications from Dicoding and 25 badges from Google Cloud Skills Boost. </li>
+                <li className="ps-1 text-sm text-gray-700">Developed backend RESTful APIs using Node.js and Express for Skinfriend, an AI-powered skincare application, to handle user authentication and profile management</li>
+                <li className="ps-1 text-sm text-gray-700">Integrated Machine Learning models into backend endpoints using Flask to process user images and return real-time skincare analysis to the mobile app</li>
                 <li className="ps-1 text-sm text-gray-700">
-                  Contributed to Capstone Project by developing APIs for ML model integration and user account management. Utilized Google Cloud Platform (GCP) services to optimize backend functionality and scalability.
+                  Deployed backend microservices on Google Cloud Platform (GCP) using App Engine for core user APIs and Cloud Run for ML model inference
                 </li>
-              </ul>
-            </div>
-          </div>
-
-          <div className="group relative flex gap-x-5">
-            <div className="relative group-last:after:hidden after:absolute after:top-8 after:bottom-2 after:start-5 after:w-px after:-translate-x-[0.5px] after:bg-gray-400">
-              <div className="relative z-10 size-10 flex justify-center items-center">
-                <img className="shrink-0 rounded-full" src="/img/digitalent-logo.png" alt="Avatar" />
-              </div>
-            </div>
-
-            <div className="grow pb-8 group-last:pb-0">
-              <div className="flex justify-between items-center">
-                <p className="font-semibold text-sm text-gray-900 mb-1">Junior Web Developer Trainee</p>
-                <h3 className="mb-1 text-xs text-gray-600">Jul 2024</h3>
-              </div>
-
-              <h3 className="mb-1 text-xs text-gray-900">Digital Talent Scholarship</h3>
-
-              <ul className="list-disc ms-4 mt-3 space-y-1.5">
-                <li className="ps-1 text-sm text-gray-700">Completed an intensive web development training program focused on HTML, Bootstrap, and PHP.</li>
-                <li className="ps-1 text-sm text-gray-700">Developed a company profile website as a capstone project, choosing "Pierrot Studio" as a fictional company.</li>
-                <li className="ps-1 text-sm text-gray-700">Implemented CRUD functionality for two sections of the website and completed the project within a one-day deadline.</li>
-                <li className="ps-1 text-sm text-gray-700">Gained hands-on experience in web development and project management.</li>
               </ul>
             </div>
           </div>
